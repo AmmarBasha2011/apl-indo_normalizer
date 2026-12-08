@@ -1,0 +1,20 @@
+{
+  "name": "indo_normalizer",
+  "package": "indo-normalizer",
+  "version": "1.0.0",
+  "title": "مكتبة indo_normalizer — مكتبة indo_normalizer للغة APL للغة APL",
+  "description": "مكتبة indo_normalizer للغة APL. كلمات عربية للغة APL تلف حزمة indo_normalizer.",
+  "entry": "indo_normalizer_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "indo-normalizer"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "indo_normalizer"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-indo_normalizer"
+}
